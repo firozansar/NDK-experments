@@ -49,6 +49,7 @@ target_compile_options(native-lib PRIVATE
 ```
 
 - **`-fvisibility=hidden`** hides all C++ symbols by default. Only functions explicitly marked `JNIEXPORT` (static JNI entry points + `JNI_OnLoad` / `JNI_OnUnload`) are exported in the `.so` dynamic symbol table.
+- **`-Wl,--exclude-libs,ALL`** prevents statically linked libraries (`ndk_core`, `libc++_static`) from re-exporting their internal symbols in the `.so` dynamic symbol table.
 - Dynamically registered functions (`RegisterNatives` in `advanced_jni.cpp`) remain completely internal — reducing `.so` size, speeding up dynamic linking, and avoiding unintended symbol collisions.
 
 ---
