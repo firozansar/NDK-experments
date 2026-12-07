@@ -1,0 +1,5 @@
+Android NDK AAssetManager Demo
+==============================
+This text file is packaged inside app/src/main/assets/ndk_sample.txt
+and read directly in C++ using <android/asset_manager_jni.h> without
+copying the file through Java InputStreams first.

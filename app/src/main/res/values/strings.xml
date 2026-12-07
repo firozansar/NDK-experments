@@ -1,4 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">NDK Experiments</string>
-    <string name="hello">Hello from Firoz</string>
+    <string name="app_name">Android NDK Guide</string>
+    <string name="subtitle_guide">Basic → Intermediate → Advanced C++17 &amp; JNI Showcase</string>
+
+    <string name="section_basic_title">1. Basic JNI (Static Registration)</string>
+    <string name="hint_name">Enter a name</string>
+    <string name="default_name">World</string>
+    <string name="btn_greet">Run C++ Greeting</string>
+
+    <string name="section_intermediate_title">2. Intermediate JNI (Objects, Exceptions, DirectBuffer, Native Handle)</string>
+    <string name="hint_numbers">Comma-separated integers</string>
+    <string name="default_numbers">12, 45, 7, 89, 23, 56</string>
+    <string name="btn_compute_stats">Compute Stats &amp; Demo</string>
+    <string name="btn_xor_buffer">Run Zero-Copy XOR Roundtrip</string>
+    <string name="btn_counter_inc">+1</string>
+    <string name="btn_counter_add10">+10</string>
+    <string name="btn_counter_reset">Reset</string>
+
+    <string name="section_advanced_title">3. Advanced NDK (RegisterNatives, Threads, Assets, Bitmap)</string>
+    <string name="btn_parallel_sum">Run Parallel Sum</string>
+    <string name="btn_async_worker">Start Native Worker Thread</string>
+    <string name="btn_filter_original">Original</string>
+    <string name="btn_filter_grayscale">Grayscale</string>
+    <string name="btn_filter_sepia">Sepia</string>
+    <string name="btn_filter_invert">Invert</string>
 </resources>

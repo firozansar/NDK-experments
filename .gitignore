@@ -1,13 +1,35 @@
-.gradle
-.idea
-**/*.iml
-local.properties
-build
-*~
-.externalNativeBuild
-libwebp
-.DS_Store
-**/ndkHelperBin
-**/.cxx
-display-p3/third_party
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
 
+# Native / CMake build outputs
+.cxx/
+app/.cxx/
+native-tests/build/
+cmake-build-*/
+
+# Local configuration
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+
+# IDE
+.idea/
+*.iml
+.kotlin/
+.fleet/
+
+# macOS / Xcode
+.DS_Store
+iosApp/iosApp.xcodeproj/xcuserdata/
+iosApp/iosApp.xcodeproj/project.xcworkspace/xcuserdata/
+iosApp/DerivedData/
+iosApp/build/
+
+# Kotlin/JS & Wasm
+kotlin-js-store/
+node_modules/

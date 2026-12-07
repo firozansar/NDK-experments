@@ -1,17 +1,18 @@
-# Add project specific ProGuard rules here.
-# By default, the flags in this file are appended to flags specified
-# in /Applications/adt/sdk/tools/proguard/proguard-android.txt
-# You can edit the include path and order by changing the proguardFiles
-# directive in build.gradle.
+# ProGuard / R8 rules for Android NDK / JNI classes.
 #
-# For more details, see
-#   http://developer.android.com/guide/developing/tools/proguard.html
+# When minifyEnabled = true, R8 can rename or strip classes, fields, and methods
+# that are only referenced from C++ via JNI (FindClass / GetMethodID / GetFieldID).
+# Always keep JNI entry points, callback interfaces, and JNI-marshaled models.
 
-# Add any project specific keep options here:
+# Keep classes containing native methods and their native method names.
+-keepclasseswithmembernames class * {
+    native <methods>;
+}
 
-# If your project uses WebView with JS, uncomment the following
-# and specify the fully qualified class name to the JavaScript interface
-# class:
-#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
-#   public *;
-#}
+# Keep classes and members accessed from C++ via JNI reflection (FindClass / GetFieldID / GetMethodID).
+-keep class uk.co.firozansari.ndkexperiments.model.** { *; }
+-keep interface uk.co.firozansari.ndkexperiments.jni.** { *; }
+-keep class uk.co.firozansari.ndkexperiments.jni.** {
+    native <methods>;
+    <init>(...);
+}
