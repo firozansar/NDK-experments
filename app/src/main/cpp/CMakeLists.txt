@@ -20,6 +20,7 @@ target_compile_options(ndk_core PRIVATE
     -Wall
     -Wextra
     -Wpedantic
+    -fvisibility=hidden
 )
 
 # 2. Android JNI shared library exposed to Java via System.loadLibrary("native-lib")
@@ -37,9 +38,11 @@ target_compile_options(native-lib PRIVATE
     -fvisibility=hidden
 )
 
-# Android 15+ (API 35) 16 KB memory page-size compatibility for 64-bit ABIs.
+# Android 15+ (API 35) 16 KB memory page-size compatibility for 64-bit ABIs,
+# plus --exclude-libs,ALL so statically linked STL/core symbols stay private inside the .so.
 target_link_options(native-lib PRIVATE
     "-Wl,-z,max-page-size=16384"
+    "-Wl,--exclude-libs,ALL"
 )
 
 find_library(log-lib log)
