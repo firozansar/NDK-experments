@@ -4,12 +4,12 @@ plugins {
 
 android {
     namespace 'uk.co.firozansari.ndkexperiments'
-    compileSdk 35
+    compileSdk 36
 
     defaultConfig {
         applicationId "uk.co.firozansari.ndkexperiments"
         minSdk 28
-        targetSdk 35
+        targetSdk 36
         versionCode 3
         versionName "2.0"
 

@@ -21,8 +21,7 @@ public final class UserProfile {
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
-        if (!(o instanceof UserProfile)) return false;
-        UserProfile that = (UserProfile) o;
+        if (!(o instanceof UserProfile that)) return false;
         return age == that.age && active == that.active && Objects.equals(name, that.name);
     }
 
