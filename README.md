@@ -66,7 +66,7 @@ Why this matters:
 ## Prerequisites
 
 - **Android Studio** (or JDK 17+)
-- **Android SDK** (API 35) with **NDK** (r27+ recommended for 16 KB page support) and **CMake 3.22.1+**
+- **Android SDK** (API 36) with **NDK** (r27+ recommended for 16 KB page support) and **CMake 3.22.1+**
 - Optional for host C++ tests: system `clang++` / `g++` + `cmake` (or the `cmake` bundled inside `$ANDROID_HOME/cmake/3.22.1/bin`)
 
 ---
@@ -98,6 +98,3 @@ With a connected device or running emulator:
 
 ---
 
-## License
-
-See [LICENSE](LICENSE).
